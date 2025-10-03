@@ -1,16 +1,19 @@
-## Hi there 👋
+# 👋 Hi, I'm Rajesh
 
-<!--
-**rajanthari/rajanthari** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Passionate about Java, Spring Boot, and Cloud-Native Apps
 
-Here are some ideas to get you started:
+### 📚 What I'm Learning
+- Event-driven architectures with Kafka
+- Modernizing legacy systems to Spring 6 & Java 21
+- AI integrations in enterprise apps
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+**Languages and Tools:**  
+
+<a href="https://github.com/rajanthari">
+  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rajanthari&theme=light&count_private=true&layout=compact" alt="Rajesh's most used languages" />
+</a>
+
+### 📫 Connect with me
+- [LinkedIn](https://www.linkedin.com/in/rajanthari)  
+- [X](https://x.com/rajanthari)
